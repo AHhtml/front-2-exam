@@ -1,0 +1,415 @@
+
+/* تصغير الهوامش الافتراضية وإعدادات الخط الأساسية */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+
+
+
+/* --- التنسيقات الأساسية للأزرار (شاشات الكمبيوتر) --- */
+#sing {
+    background-color: #ffcc00; /* الأصفر */
+    color: #000;
+    border: none;
+    padding: 8px 20px;
+    font-weight: 600;
+    border-radius: 4px;
+    cursor: pointer;
+    text-transform: capitalize;
+    white-space: nowrap; /* يمنع نزول النص لسطر جديد */
+}
+
+#serch {
+    background-color: #ffffff;
+    color: transparent;
+    border: 1px solid #cccccc;
+    width: 38px;
+    height: 38px;
+    border-radius: 4px;
+    cursor: pointer;
+    position: relative;
+}
+
+/* رسم عدسة البحث داخل الزر */
+#serch::before {
+    content: "";
+    position: absolute;
+    top: 10px;
+    left: 10px;
+    width: 12px;
+    height: 12px;
+    border: 2px solid #333;
+    border-radius: 50%;
+}
+#serch::after {
+    content: "";
+    position: absolute;
+    top: 22px;
+    left: 22px;
+    width: 6px;
+    height: 2px;
+    background-color: #333;
+    transform: rotate(45deg);
+}
+
+/* تنسيق وسم البراند ليكون متناسق */
+#llog {
+    font-weight: 700;
+    color: #000;
+    text-decoration: none;
+}
+
+
+/* --- السحر كله هنا: الشاشات الصغيرة (الموبايل والتابلت) --- */
+@media (max-width: 991px) {
+    
+    /* 1. إخفاء زر البحث تماماً في الموبايل بناءً على التصميم المرسل */
+    #serch {
+        display: none !important;
+    }
+
+    /* 2. تصغير حجم زر Sign up قليلاً ليناسب شاشة الموبايل */
+    #sing {
+        padding: 6px 15px;
+        font-size: 0.9rem;
+    }
+
+    /* 3. إلغاء الحدود الافتراضية المزعجة لزر الهامبرغر في بوتستراب */
+    .navbar-toggler {
+        border: none !important;
+        padding: 0;
+    }
+    
+    .navbar-toggler:focus {
+        box-shadow: none !important;
+    }
+   
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+/* تنسيق زر التسجيل (Sign up) */
+#sing {
+    background-color: #ffcc00; /* اللون الأصفر الزاهي */
+    color: #000000; /* لون النص أسود */
+    border: none;
+    padding: 10px 24px;
+    font-size: 1rem;
+    font-weight: 600;
+    border-radius: 4px; /* انحناء بسيط للحواف */
+    cursor: pointer;
+    text-transform: capitalize; /* لجعل الحرف الأول كبير */
+    transition: background-color 0.3s ease;
+}
+
+#sing:hover {
+    background-color: #e6b800; /* درجة أغمق عند تمرير الماوس */
+}
+
+/* تنسيق زر البحث (Search) ليظهر كأيقونة مكبرة */
+#serch {
+    background-color: #ffffff; /* خلفية بيضاء */
+    color: transparent; /* إخفاء كلمة "بحث" المكتوبة بالنص */
+    border: 1px solid #cccccc; /* إطار رمادي خفيف */
+    width: 42px;
+    height: 42px;
+    border-radius: 4px;
+    cursor: pointer;
+    position: relative;
+    transition: all 0.3s ease;
+}
+
+/* رسم أيقونة العدسة داخل الزر باستخدام الـ Pseudo-elements */
+#serch::before {
+    content: "";
+    position: absolute;
+    top: 12px;
+    left: 12px;
+    width: 12px;
+    height: 12px;
+    border: 2px solid #333333; /* دائرة العدسة */
+    border-radius: 50%;
+}
+
+#serch::after {
+    content: "";
+    position: absolute;
+    top: 25px;
+    left: 25px;
+    width: 6px;
+    height: 2px;
+    background-color: #333333; /* عصا العدسة */
+    transform: rotate(45deg);
+}
+
+#serch:hover {
+    border-color: #1a355e; /* تغيير لون الإطار عند التمرير */
+    background-color: #f7f9fa;
+}
+
+
+
+/* حاوية السيكشن بالكامل باللون الخلفية الفاتح المائل للأزرق */
+.hero-section {
+    background-color: #f0f5fa; /* لون الخلفية المائل للأزرق الخفيف جداً */
+    min-height: 85vh;
+    display: flex;
+    align-items: center;
+    padding: 60px 20px;
+    overflow: hidden;
+}
+
+/* الحاوية الداخلية لضبط العرض والوسطية */
+.container {
+    width: 100%;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.hero-container {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 40px;
+}
+
+/* محتوى النصوص */
+.hero-content {
+    flex: 1;
+    max-width: 550px;
+}
+
+.hero-subtitle {
+    display: inline-block;
+    color: #0b2240; /* لون أزرق غامق للعنوان الفرعي */
+    font-size: 1.5rem;
+    font-weight: 700;
+    margin-bottom: 15px;
+}
+
+.hero-title {
+    color: #1a355e; /* لون كحلي داكن */
+    font-size: 3.2rem;
+    font-weight: bold;
+    line-height: 1.2;
+    margin-bottom: 30px;
+}
+
+/* الأزرار وتنسيقها */
+.hero-buttons {
+    display: flex;
+    gap: 15px;
+}
+
+.btn {
+    display: inline-block;
+    padding: 12px 30px;
+    font-size: 1rem;
+    font-weight: 600;
+    text-decoration: none;
+    border-radius: 4px;
+    transition: all 0.3s ease;
+}
+
+.btn-primary {
+    background-color: #ffcc00; /* اللون الأصفر الزاهي */
+    color: #000;
+}
+
+.btn-primary:hover {
+    background-color: #e6b800;
+}
+
+.btn-secondary {
+    background-color: transparent;
+    color: #1a355e;
+    border: 1px solid #ccc;
+}
+
+.btn-secondary:hover {
+    background-color: #fff;
+    border-color: #1a355e;
+}
+
+/* محتوى الصورة */
+.hero-image {
+    flex: 1;
+    display: flex;
+    justify-content: flex-end;
+}
+
+.hero-image img {
+    max-width: 100%;
+    height: auto;
+    object-fit: contain;
+}
+
+/* --- جعل التصميم متجاوب للأجهزة المحمولة (Responsive) --- */
+@media (max-width: 991px) {
+    .navbar{
+        padding: 1rem;
+    }
+     #llog{
+        display: none;
+    }
+    #serch{
+        display: none;
+    }
+    .hero-container {
+        flex-direction: column-reverse; /* الصورة تصبح فوق النص في الشاشات الصغيرة */
+        text-align: center;
+    }
+
+    .hero-image {
+        justify-content: center;
+    }
+
+    .hero-title {
+        font-size: 2.5rem;
+    }
+
+    .hero-buttons {
+        justify-content: center;
+    }
+}
+
+
+
+
+
+
+/* --- تعديل الشاشات الصغيرة لتطابق صورة "exam- moblie.png" --- */
+@media (width <768px) {
+   
+    .hero-section {
+        padding: 40px 15px; /* تقليل الهوامش الداخلية للسيكشن */
+    }
+
+    .hero-container {
+        flex-direction: column; /* الصورة أولاً ثم النص */
+        gap: 20px;
+    }
+
+    /* ضبط حاوية الصورة لتتوسط الشاشة */
+    .hero-image {
+        justify-content: center;
+        width: 100%;
+    }
+
+    .hero-image img {
+        max-width: 85%; /* تصغير حجم الصورة قليلاً ليماثل التصميم */
+    }
+
+    /* تحويل منطقة النصوص إلى بطاقة بيضاء منفصلة */
+    .hero-content {
+        background-color: #ffffff; /* الخلفية البيضاء للبطاقة */
+        padding: 30px 20px; /* مسافة داخلية مريحة للنصوص والأزرار */
+        border-radius: 4px; /* انحناء بسيط جداً للحواف */
+        text-align: center; /* توسيط كل النصوص */
+        width: 100%;
+        max-width: 100%;
+        box-shadow: 0 4px 10px rgba(0, 0, 0, 0.02); /* ظل خفيف جداً إذا رغبت */
+    }
+
+    .hero-subtitle {
+        font-size: 1.3rem;
+        margin-bottom: 10px;
+    }
+
+    .hero-title {
+        font-size: 1.8rem; /* تصغير حجم العنوان ليناسب الموبايل */
+        margin-bottom: 25px;
+    }
+
+    /* جعل الأزرار متجاورة ومتوسطة */
+    .hero-buttons {
+        justify-content: center;
+        gap: 10px;
+    }
+
+    .btn {
+        padding: 10px 20px; /* تقليل حجم الأزرار قليلاً */
+        font-size: 0.95rem;
+    }
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+/* --- تعديل كافة الشاشات الصغيرة لضمان الصورة في الأعلى --- */
+@media (width< 991px) {
+    .hero-section {
+        padding: 40px 15px; 
+    }
+
+    .hero-container {
+        flex-direction: column-reverse; /* تعكس الترتيب لتصبح الصورة في الأعلى دائماً */
+        gap: 25px;
+    }
+
+    .hero-image {
+        justify-content: center;
+        width: 100%;
+    }
+
+    .hero-image img {
+        max-width: 85%; /* حجم متناسق للصورة على الموبايل والتابلت */
+        height: auto;
+    }
+
+    /* صندوق المحتوى الأبيض */
+    .hero-content {
+        background-color: #ffffff; 
+        padding: 35px 25px; 
+        border-radius: 4px; 
+        text-align: center; /* توسيط النصوص والأزرار */
+        width: 100%;
+        max-width: 100%;
+    }
+
+    .hero-subtitle {
+        font-size: 1.4rem;
+        margin-bottom: 12px;
+    }
+
+    .hero-title {
+        font-size: 2rem; /* حجم خط مناسب ومريح للعين على الشاشات الصغيرة */
+        margin-bottom: 25px;
+    }
+
+    .hero-buttons {
+        justify-content: center;
+        gap: 12px;
+    }
+
+    .btn {
+        padding: 10px 22px;
+        font-size: 0.95rem;
+    }
+}

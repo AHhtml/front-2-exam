@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="./bootstrap/bootstrap.css">
+    <link rel="stylesheet" href="./Final.css">
+    <title>Document</title>
+</head>
+
+<body>
+
+
+
+    <section class="container">
+        <nav class="navbar navbar-expand-lg navbar-light bg-white py-3 ">
+            <div class="container-fluid d-flex align-items-center justify-content-between">
+
+                <div class="navbar-brand-wrapper d-flex align-items-center">
+                    <img src="./img/header_logo.png" alt="Logo" class="me-2" style="height: 40px;">
+                    <a id="llog" class="navbar-brand mb-0" href="#">For Education</a>
+                </div>
+
+                <div class="d-flex align-items-center gap-2 order-lg-3">
+
+                    <div id="cartButton" class="d-flex align-items-center gap-2">
+                        <!-- <button id="sing">sing up</button> -->
+                        <button id="sing" type="button" class="btn btn-primary " data-bs-toggle="modal"
+                            data-bs-target="#login">
+                            sing up
+                        </button>
+                        <button id="serch">بحث</button>
+                    </div>
+
+                    <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
+                        data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent"
+                        aria-expanded="false" aria-label="Toggle navigation">
+                        <span class="navbar-toggler-icon"></span>
+                    </button>
+
+                </div>
+
+                <div class="collapse navbar-collapse justify-content-center order-lg-2" id="navbarSupportedContent">
+                    <ul class="navbar-nav mx-auto mb-2 mb-lg-0 gap-4">
+                        <li class="nav-item">
+                            <a class="nav-link active" aria-current="page" href="#">Home</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="#">About</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="#">Course</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="#">Contact</a>
+                        </li>
+                    </ul>
+                </div>
+
+            </div>
+        </nav>
+    </section>
+
+
+
+
+
+    <div class="hero-section">
+        <section class="container">
+            <div class="container hero-container">
+
+                <div class="hero-content">
+                    <span class="hero-subtitle">Become Master</span>
+                    <h1 class="hero-title">Learn New Skills <br>Online Find Best <br>Courses</h1>
+
+                    <div class="hero-buttons">
+                        <a href="#" class="btn btn-primary">Get A Quote</a>
+                        <a href="#" class="btn btn-secondary">Read more</a>
+                    </div>
+                </div>
+
+                <div class="hero-image">
+                    <img src="./img/main_pic.png" alt="Learning Illustration">
+                </div>
+
+            </div>
+        </section>
+    </div>
+
+
+    <!-- <button type="button" class="btn btn-primary m-5" data-bs-toggle="modal" data-bs-target="#login">
+        login
+    </button> -->
+
+
+
+    <!-- Modal -->
+    <div class="modal fade" id="login" data-bs-backdrop="static" data-bs-keyboard="false" tabindex="-1"
+        aria-labelledby="staticBackdropLabel" aria-hidden="true">
+        <div class="modal-dialog">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h1 class="modal-title fs-5" id="login">logun screen</h1>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                </div>
+                <div class="modal-body">
+                    <form action="" class="needs-validation" novalidate>
+                        <div class="mb-3">
+                            <label for="mail" class="col-form-label">Email:</label>
+                            <input type="email" class="form-control" id="mail" required>
+                            <div class="valid-feedback">
+                                good!
+                            </div>
+                            <div class="invalid-feedback">
+                                Pleas enter corrcet email
+                            </div>
+                        </div>
+                        <div class="mb-3">
+                            <label for="passW" class="col-form-label">password:</label>
+                            <input type="password" class="form-control" id="passW" required>
+                            <div class="valid-feedback">
+                                good!
+                            </div>
+                            <div class="invalid-feedback">
+                                Pleas enter corrcet password
+                            </div>
+                        </div>
+                        <button id="sing" class="btn btn-success w-100">login</button>
+                    </form>
+                </div>
+<!-- 
+                <div class="modal-footer">
+                    <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Close</button>
+                    <button type="button" class="btn btn-primary">Understood</button>
+                </div> -->
+            </div>
+        </div>
+    </div>
+
+
+    <script src="./bootstrap/bootstrap.js"></script>
+</body>
+
+</html>
